@@ -2,6 +2,11 @@
 name = "gachors-core"
 version = "0.1.0"
 edition = "2024"
+license = "MIT"
+readme = "README.md"
+repository = "https://github.com/gachors/core"
+homepage = "https://github.com/gachors/core"
+description = "Foundational traits, types and utilities for Gachors ecosystem."
 
 [dependencies]
 anyhow = "1.0.103"
